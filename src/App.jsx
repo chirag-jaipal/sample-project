@@ -10,6 +10,7 @@ function App() {
   return (
     <div>
       <h1>Sample Project</h1>
+      <p>This is a para</p>
     </div>
   );
 }
