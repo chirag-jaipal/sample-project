@@ -37,10 +37,7 @@ Then use this structure if there are findings:
 ## Guidelines
 
 - Be specific: reference the relevant code, function names, or line context
-- Be constructive: explain *why* something is a problem and suggest a fix
-- Be proportional: don't nitpick minor style issues if there are real bugs
-- If the diff looks clean with no concerns, say so clearly in 1–2 sentences — do not invent problems
-- Tailor feedback to the repository language and conventions visible in the diff`;
+- Be constructive: explain *why* something is a problem\;
 
 type ReviewInput = {
   repoFullName: string;
